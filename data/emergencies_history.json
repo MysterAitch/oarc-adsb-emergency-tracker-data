@@ -5748,5 +5748,15 @@
         "alert_last_seen": "2026-11-27T10:57:38",
         "alert_detection_stopped": "2026-11-27T11:18:51",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "CFE62N",
+        "hex": "407777",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=407777",
+        "alert_detected": "2026-11-30T12:50:57",
+        "alert_last_seen": "2026-11-30T13:33:50",
+        "alert_detection_stopped": "2026-11-30T14:04:09",
+        "alert_status": "inactive"
     }
 ]
