@@ -5758,5 +5758,45 @@
         "alert_last_seen": "2026-11-30T13:33:50",
         "alert_detection_stopped": "2026-11-30T14:04:09",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "GCBAN",
+        "hex": "4045be",
+        "squawk": "7600",
+        "link": "https://adsb.oarc.uk/?icao=4045be",
+        "alert_detected": "2026-11-30T15:04:13",
+        "alert_last_seen": "2026-11-30T15:11:35",
+        "alert_detection_stopped": "2026-11-30T15:11:40",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "EJU43LD",
+        "hex": "440053",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=440053",
+        "alert_detected": "2026-11-30T15:20:08",
+        "alert_last_seen": "2026-11-30T15:27:21",
+        "alert_detection_stopped": "2026-11-30T15:27:26",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "UAY12",
+        "hex": "400e97",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=400e97",
+        "alert_detected": "2026-11-30T15:26:50",
+        "alert_last_seen": "2026-11-30T15:27:06",
+        "alert_detection_stopped": "2026-11-30T15:31:02",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "",
+        "hex": "440053",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=440053",
+        "alert_detected": "2026-11-30T15:40:45",
+        "alert_last_seen": "2026-11-30T15:42:20",
+        "alert_detection_stopped": "2026-11-30T15:42:26",
+        "alert_status": "inactive"
     }
 ]
