@@ -5848,5 +5848,45 @@
         "alert_last_seen": "2026-12-01T13:50:40",
         "alert_detection_stopped": "2026-12-01T13:51:56",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "UKP028",
+        "hex": "4062d2",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=4062d2",
+        "alert_detected": "2026-12-01T23:55:31",
+        "alert_last_seen": "2026-12-02T00:00:28",
+        "alert_detection_stopped": "2026-12-02T00:23:06",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "PPU01",
+        "hex": "48c9f3",
+        "squawk": "7600",
+        "link": "https://adsb.oarc.uk/?icao=48c9f3",
+        "alert_detected": "2026-12-02T10:18:14",
+        "alert_last_seen": "2026-12-02T10:18:50",
+        "alert_detection_stopped": "2026-12-02T10:29:28",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "UAQ01",
+        "hex": "400ef3",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=400ef3",
+        "alert_detected": "2026-12-02T13:35:11",
+        "alert_last_seen": "2026-12-02T13:43:08",
+        "alert_detection_stopped": "2026-12-02T13:43:18",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "",
+        "hex": "407d23",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=407d23",
+        "alert_detected": "2026-12-02T14:49:22",
+        "alert_last_seen": "2026-12-02T14:53:13",
+        "alert_detection_stopped": "2026-12-02T14:55:39",
+        "alert_status": "inactive"
     }
 ]
