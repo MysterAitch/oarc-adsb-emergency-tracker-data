@@ -5978,5 +5978,45 @@
         "alert_last_seen": "2026-12-07T13:21:16",
         "alert_detection_stopped": "2026-12-07T13:36:21",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "AIB01NQ",
+        "hex": "389ffb",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=389ffb",
+        "alert_detected": "2026-12-07T14:18:39",
+        "alert_last_seen": "2026-12-07T14:18:39",
+        "alert_detection_stopped": "2026-12-07T14:20:55",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "",
+        "hex": "896406",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=896406",
+        "alert_detected": "2026-12-07T17:24:32",
+        "alert_last_seen": "2026-12-07T17:25:22",
+        "alert_detection_stopped": "2026-12-07T17:52:10",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "GCTCG",
+        "hex": "400d03",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=400d03",
+        "alert_detected": "2026-12-07T18:56:27",
+        "alert_last_seen": "2026-12-07T18:57:23",
+        "alert_detection_stopped": "2026-12-07T18:57:28",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "GCTCG",
+        "hex": "400d03",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=400d03",
+        "alert_detected": "2026-12-07T18:58:03",
+        "alert_last_seen": "2026-12-07T19:01:24",
+        "alert_detection_stopped": "2026-12-07T19:01:30",
+        "alert_status": "inactive"
     }
 ]
