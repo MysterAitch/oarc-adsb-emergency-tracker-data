@@ -1,11 +1,11 @@
 [
     {
-        "flight": "NPT1B",
-        "hex": "406b1b",
-        "squawk": "7700",
-        "link": "https://adsb.oarc.uk/?icao=406b1b",
-        "alert_detected": "2026-12-09T00:41:17",
-        "alert_last_seen": "2026-12-09T01:00:16",
+        "flight": "JDW828",
+        "hex": "43c208",
+        "squawk": "7600",
+        "link": "https://adsb.oarc.uk/?icao=43c208",
+        "alert_detected": "2026-12-09T10:08:17",
+        "alert_last_seen": "2026-12-09T10:09:33",
         "alert_detection_stopped": "",
         "alert_status": "active"
     }
