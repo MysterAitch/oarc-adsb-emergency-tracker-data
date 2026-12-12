@@ -6128,5 +6128,15 @@
         "alert_last_seen": "2026-12-10T12:58:22",
         "alert_detection_stopped": "2026-12-10T13:04:24",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "GBNSM",
+        "hex": "40295c",
+        "squawk": "7600",
+        "link": "https://adsb.oarc.uk/?icao=40295c",
+        "alert_detected": "2026-12-11T10:47:26",
+        "alert_last_seen": "2026-12-11T11:02:32",
+        "alert_detection_stopped": "2026-12-11T11:04:57",
+        "alert_status": "inactive"
     }
 ]
