@@ -6148,5 +6148,65 @@
         "alert_last_seen": "2026-12-12T14:04:00",
         "alert_detection_stopped": "2026-12-12T14:29:27",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "ELY027",
+        "hex": "738075",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=738075",
+        "alert_detected": "2026-12-13T07:40:01",
+        "alert_last_seen": "2026-12-13T07:55:51",
+        "alert_detection_stopped": "2026-12-13T07:55:56",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "ELY027",
+        "hex": "738075",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=738075",
+        "alert_detected": "2026-12-13T07:56:46",
+        "alert_last_seen": "2026-12-13T08:01:38",
+        "alert_detection_stopped": "2026-12-13T08:01:43",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "ELY027",
+        "hex": "738075",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=738075",
+        "alert_detected": "2026-12-13T08:02:33",
+        "alert_last_seen": "2026-12-13T08:03:34",
+        "alert_detection_stopped": "2026-12-13T08:03:39",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "",
+        "hex": "738075",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=738075",
+        "alert_detected": "2026-12-13T08:03:44",
+        "alert_last_seen": "2026-12-13T08:08:06",
+        "alert_detection_stopped": "2026-12-13T08:12:12",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "",
+        "hex": "738075",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=738075",
+        "alert_detected": "2026-12-13T08:22:10",
+        "alert_last_seen": "2026-12-13T08:23:16",
+        "alert_detection_stopped": "2026-12-13T08:23:26",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "GGJCD",
+        "hex": "402dde",
+        "squawk": "7500",
+        "link": "https://adsb.oarc.uk/?icao=402dde",
+        "alert_detected": "2026-12-13T10:34:14",
+        "alert_last_seen": "2026-12-13T10:35:45",
+        "alert_detection_stopped": "2026-12-13T10:45:13",
+        "alert_status": "inactive"
     }
 ]
