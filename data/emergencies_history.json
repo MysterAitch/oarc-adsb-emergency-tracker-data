@@ -6328,5 +6328,15 @@
         "alert_last_seen": "2026-12-19T18:49:21",
         "alert_detection_stopped": "2026-12-19T18:53:12",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "RUK9WP",
+        "hex": "407f0e",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=407f0e",
+        "alert_detected": "2026-12-21T06:41:10",
+        "alert_last_seen": "2026-12-21T06:45:57",
+        "alert_detection_stopped": "2026-12-21T06:56:50",
+        "alert_status": "inactive"
     }
 ]
