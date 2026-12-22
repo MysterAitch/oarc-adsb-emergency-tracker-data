@@ -6368,5 +6368,25 @@
         "alert_last_seen": "2026-12-22T14:41:52",
         "alert_detection_stopped": "2026-12-22T14:49:59",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "AEH111",
+        "hex": "4b008b",
+        "squawk": "7600",
+        "link": "https://adsb.oarc.uk/?icao=4b008b",
+        "alert_detected": "2026-12-22T21:28:59",
+        "alert_last_seen": "2026-12-22T21:37:01",
+        "alert_detection_stopped": "2026-12-22T21:37:06",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "",
+        "hex": "4b008b",
+        "squawk": "7600",
+        "link": "https://adsb.oarc.uk/?icao=4b008b",
+        "alert_detected": "2026-12-22T21:40:42",
+        "alert_last_seen": "2026-12-22T21:42:23",
+        "alert_detection_stopped": "2026-12-22T21:43:33",
+        "alert_status": "inactive"
     }
 ]
