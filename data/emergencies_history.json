@@ -6398,5 +6398,25 @@
         "alert_last_seen": "2026-12-23T15:29:19",
         "alert_detection_stopped": "2026-12-23T15:29:44",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "BAW971",
+        "hex": "4009db",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=4009db",
+        "alert_detected": "2026-12-26T06:51:14",
+        "alert_last_seen": "2026-12-26T07:04:13",
+        "alert_detection_stopped": "2026-12-26T07:04:43",
+        "alert_status": "inactive"
+    },
+    {
+        "flight": "BAW971",
+        "hex": "4009db",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=4009db",
+        "alert_detected": "2026-12-26T07:05:28",
+        "alert_last_seen": "2026-12-26T07:07:14",
+        "alert_detection_stopped": "2026-12-26T07:07:34",
+        "alert_status": "inactive"
     }
 ]
