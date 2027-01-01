@@ -6448,5 +6448,15 @@
         "alert_last_seen": "2026-12-28T12:00:21",
         "alert_detection_stopped": "2026-12-28T12:00:27",
         "alert_status": "inactive"
+    },
+    {
+        "flight": "RYR2975",
+        "hex": "4ca850",
+        "squawk": "7700",
+        "link": "https://adsb.oarc.uk/?icao=4ca850",
+        "alert_detected": "2027-01-01T12:44:31",
+        "alert_last_seen": "2027-01-01T13:02:57",
+        "alert_detection_stopped": "2027-01-01T13:03:02",
+        "alert_status": "inactive"
     }
 ]
